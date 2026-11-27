@@ -1,0 +1,21 @@
+﻿Hàm,Thuật toán,Chỉ số,Tỉ lệ đạt (%),Trung vị vòng lặp
+G1,ICA,Tìm thấy cực tiểu,87.0,8.0
+G1,ICA,Mean quần thể hội tụ,63.0,75.0
+G1,ICA,Mean đế quốc hội tụ,72.0,68.5
+G1,ICA,Còn 1 đế quốc,35.0,84.0
+G1,GA,Tìm thấy cực tiểu,100.0,13.5
+G1,GA,Mean quần thể hội tụ,0.0,nan
+G1,PSO,Tìm thấy cực tiểu,100.0,45.0
+G1,PSO,Mean quần thể hội tụ,100.0,167.0
+G2,ICA,Tìm thấy cực tiểu,99.0,5.0
+G2,ICA,Mean quần thể hội tụ,55.0,78.0
+G2,ICA,Mean đế quốc hội tụ,60.0,76.0
+G2,ICA,Còn 1 đế quốc,0.0,nan
+G3,ICA,Tìm thấy cực tiểu,67.0,12.0
+G3,ICA,Mean quần thể hội tụ,67.0,43.0
+G3,ICA,Mean đế quốc hội tụ,67.0,37.0
+G3,ICA,Còn 1 đế quốc,96.0,45.0
+G4,ICA,Tìm thấy cực tiểu,100.0,4.0
+G4,ICA,Mean quần thể hội tụ,100.0,20.0
+G4,ICA,Mean đế quốc hội tụ,100.0,14.0
+G4,ICA,Còn 1 đế quốc,8.0,85.0
